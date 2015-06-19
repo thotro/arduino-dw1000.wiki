@@ -14,4 +14,4 @@
 
    * _DW1000-arduino-ranging-tag_ ... the tag part (i.e. a module that is considered for range determination to/by the anchor) of the simple two-way ranging application
 
- * AdapterBoard ... contains PCB files for a 1/10 inch adapter board for an easier handling of the DW1000 module e.g. on a bread-board or proto-board
+ * **AdapterBoard** ... contains PCB files for a 1/10 inch adapter board for an easier handling of the DW1000 module e.g. on a bread-board or proto-board
