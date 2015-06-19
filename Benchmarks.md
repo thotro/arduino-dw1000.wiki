@@ -1,6 +1,6 @@
 ### Benchmarks
 
-**Application code in use:** Simple sender/receiver test
+**Application code in use:** Simple sender/receiver test  
 **Configuration:** Default configuration (with any tuning of the modules disabled)
 
 Message sent interval [sec.] | Message count | Reception success rate
