@@ -14,4 +14,6 @@
 
    * _DW1000-arduino-ranging-tag_ ... the tag part (i.e. a module that is considered for range determination to/by the anchor) of the simple two-way ranging application
 
+   * _DW1000Time-arduino-test_ ... a kind-of unit test for the DW1000Time class which performs some time computations and simply prints them
+
  * **AdapterBoard** ... contains PCB files for a 1/10 inch adapter board for an easier handling of the DW1000 module e.g. on a bread-board or proto-board
