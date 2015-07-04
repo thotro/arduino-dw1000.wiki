@@ -1,5 +1,5 @@
 ### Project structure
- * **DW1000** ... contains the Arduino library (which is to be copied to the corresponding libraries folder of your Arduino install or imported via the GUI) and corresponding API docs; see [here](https://github.com/thotro/arduino-dw1000/blob/master/DW1000/doc/html/index.html)
+ * **DW1000** ... contains the Arduino library (which is to be copied to the corresponding libraries folder of your Arduino install or imported via the GUI) and corresponding API docs; see [here](https://raw.githubusercontent.com/thotro/arduino-dw1000/master/DW1000/doc/html/index.html)
 
  * **DW1000-arduino-test** ... contains Arduino test and reference code using the DW1000 library 
    * _DW1000-arduino-basic-test_ ... a simple connectivity test; sets and afterwards prints device information it reads from a properly connected module
