@@ -10,8 +10,10 @@
 
  * Simple device status querying
 
- * Simple and comprehensible RX/TX configurations and general device configuration API (docs will follow shortly)
+ * Simple and _comprehensible configuration API_ general for the device, RX and TX
 
  * _Automatic tuning_ of the chip (i.e. according to device configuration and as indicated at the various places in the spec)
 
  * Simple control over _multiple connected modules_ with one Arduino
+
+ * Dedicated API for _timestamp handling_ (i.e. for delayed sending, timestamp based computations, etc.)
