@@ -9,7 +9,7 @@ The testbed in use employs
 
 and is wired just as follows:
 
-![testbed](https://github.com/thotro/arduino-dw1000/blob/master/AdapterBoard/AdapterBoardTestBed.png)
+![testbed](https://github.com/thotro/arduino-dw1000/blob/master/adapterBoard/AdapterBoardTestBed.png)
 
 ### Adapter board
 
