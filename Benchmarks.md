@@ -29,14 +29,13 @@ There must be some issue with the tuning code. Will be repeated another day.
 
 ### Ranging accuracy
 ***
-**Samples number:** 558 
-**mean distance:** 1.501m 
-**std:** 0.0228m 
-**RX power:** around -67dBm 
-**Receive quality:** around 350 
-**FP power:** -82 dBm 
+**Samples number:** 558  
+**mean distance:** 1.501m  
+**std:** 0.0228m  
+**RX power:** around -67dBm  
+**Receive quality:** around 350  
+**FP power:** -82 dBm  
 **Real distance:** around 1.3m (not measured)
-
 
 ![](https://cloud.githubusercontent.com/assets/11630545/8998985/2f31aa8e-3734-11e5-81fa-a03723adef05.png)
 *** 
