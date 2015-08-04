@@ -18,5 +18,3 @@
  * **extras** ... contains the documentation which is published as part of the Arduino library; see [here](https://cdn.rawgit.com/thotro/arduino-dw1000/master/DW1000/doc/html/index.html) for an HTML version.
 
  * **adapterBoard** ... contains PCB files for a 1/10 inch adapter board for an easier handling of the DW1000 module e.g. on a bread-board or proto-board
-
- * **datasheets** ... contains the datasheets for Decawave's DW1000 which have been used to develop the library.
