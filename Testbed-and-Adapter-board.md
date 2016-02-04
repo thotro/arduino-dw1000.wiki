@@ -11,6 +11,10 @@ and is wired just as follows:
 
 ![testbed](https://github.com/thotro/arduino-dw1000/blob/master/adapterBoard/AdapterBoardTestBed.png)
 
+### Power supply
+
+In case one of the "smaller" Arduino boards (like the "Pro Mini") is used, please note that external power supply is a must. Usually these boards have an onboard 50mA (max.) power regulator which is by far to weak for 160mA peaks that may occur when sending packets with the DWM1000.
+
 ### Adapter board
 
 The adapter board is designed to fit a regular bread-broad or proto-board. Note: If you don't have specific SMD soldering equipment at hand, simple buy and use some additional (SMD) Flux to properly solder each pin with a regular solder iron.  
