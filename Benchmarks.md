@@ -2,7 +2,7 @@
 
 With the current driver version I was informed about maximum ranges (stable measurements) of about 70m and a minimum distance to keep (stable measurements) of about 45cm.
 
-If you made ranging tests by yourself and have numbers to report, please post them [here](../../issues/issue/63). Thanks.
+If you made ranging tests by yourself and have numbers to report, please post them [here](../issues/issue/63). Thanks.
 
 ### Benchmarks
 
