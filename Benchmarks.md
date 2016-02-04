@@ -39,3 +39,9 @@ There must be some issue with the tuning code. Will be repeated another day.
 
 ![](https://cloud.githubusercontent.com/assets/11630545/8998985/2f31aa8e-3734-11e5-81fa-a03723adef05.png)
 *** 
+
+### Range maximum and minimum
+
+With the current driver version I was informed about maximum ranges (stable measurements) of about 70m and a minimum distance to keep (stable measurements) of about 45cm.
+
+If you made ranging tests by yourself and have numbers to report, please post them in #63. Thanks.
