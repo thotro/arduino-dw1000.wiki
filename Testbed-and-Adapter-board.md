@@ -13,7 +13,7 @@ and is wired just as follows:
 
 ### Power supply
 
-In case one of the "smaller" Arduino boards (like the "Pro Mini") is used, please note that external power supply is a must. Usually these boards have an onboard 50mA (max.) power regulator which is by far to weak for 160mA peaks that may occur when sending packets with the DWM1000.
+In case one of the "smaller" Arduino boards (like the "Pro Mini") is used, please note that external power supply is a must. Usually these boards have an onboard 50mA (max.) power regulator which is by far too weak for 160mA peaks that may occur when sending packets with the DWM1000.
 
 ### Adapter board
 
