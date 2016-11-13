@@ -2,6 +2,8 @@
 
 To make use of this project you will need an Arduino and a DW1000 (or a DWM1000 module). The project contains designs for a DWM1000 adapter board, however more complex projects will require additional components and designs. This page should be use to list hardware that has been successfully used with the DecaWave chip.
 
+Instead of the adapter board, have a look [> here <](https://github.com/thotro/arduino-dw1000/issues/129). There are PCBs already availabe which carry arduino pro minis. Maybe you can get some.
+
 ## Level Shifting
 
 The DW1000 operates at 3.3V, unless you are using a 3.3V Arduino you will need to level shift the SPI lines to avoid damaging the chip. Parts listed below have all been used successfully:
