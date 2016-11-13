@@ -45,3 +45,10 @@ There must be some issue with the tuning code. Will be repeated another day.
 
 ![](https://cloud.githubusercontent.com/assets/11630545/8998985/2f31aa8e-3734-11e5-81fa-a03723adef05.png)
 *** 
+
+### Ranging accuracy over time
+***
+There was a test, a single tag ranging to a single anchor from 1.6m to 20cm range (reality). Every 10cm the tag was stopped for a short while. You can see the measurement accuracy is in 10cm domain.
+![](https://cloud.githubusercontent.com/assets/4239543/20246378/04d8c9b6-a9b6-11e6-905a-af343b3306b9.jpg)
+
+***
