@@ -43,5 +43,5 @@ Pin | Function
 18 (GND) | Ground
 
 
-### Localino specified for this library
-Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, where you can get all components. If you ask them, they also see only the PCB pre-soldered with SMD components (without the DWM1000 chip). You can get them under www.localino.net.
+### Localino specified for this library (the easier way)
+Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, incluing all components. If you ask them, they also sell PCB pre-soldered with SMD components (without the DWM1000 chip). So if you have already the Decawave chips, just send them an email. You can get the software and hardware under www.localino.net.
