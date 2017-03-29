@@ -41,3 +41,7 @@ Pin | Function
 16 (SPICLK) | SPI clock (at most 3MHz in init phase, afterwards up to 20MHz)
 17 (GPIO8) | interrupt asserted line, see DW1000 manual
 18 (GND) | Ground
+
+
+### Localino specified for this library
+Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, where you can get all components. If you ask them, they also see only the PCB pre-soldered with SMD components (without the DWM1000 chip). You can get them under www.localino.net.
