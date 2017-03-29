@@ -46,4 +46,4 @@ Pin | Function
 ### Localino PCBs / diy-kit (the easier way)
 Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, incluing all components. These work and there are no struggles with the IRQ pin or wrong wiring. 
 If you ask them, they also sell PCBs pre-soldered with SMD components (without the DWM1000 chip or Arduino). So if you have already the Decawave chips and Arduino, just send them an email and ask for the PCBs only. You can also get the software and hardware under www.localino.net. 
-They are happy with any github contribution to make this lib even better in the future!
+Lets make this lib even better in the future!
