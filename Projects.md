@@ -6,3 +6,5 @@ Please find an (unsorted) list of links to external project pages and internal l
 
 * [kuek](https://github.com/kuek) shows some indoor videos where processing is done in realtime see the youtube video [here](https://www.youtube.com/watch?v=t1kuF8y7Lwg).
 
+* [kuek](https://github.com/kuek) shows how he soldered the DWM1000 chip onto a PCB. see [here](https://www.youtube.com/watch?v=Ggv8hrLanRo)
+
