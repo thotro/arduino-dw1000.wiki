@@ -43,5 +43,5 @@ Pin | Function
 18 (GND) | Ground
 
 
-### Localino specified for this library (the easier way)
+### Localino PCBs / diy-kit (the easier way)
 Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, incluing all components. These work and there is no struggles with the IRQ pin or wrong wiring. If you ask them, they also sell PCB pre-soldered with SMD components (without the DWM1000 chip or Arduino). So if you have already the Decawave chips and Arduino, just send them an email and ask for the PCBs only. You can also get the software and hardware under www.localino.net. They are also very happy if you support work on this library.
