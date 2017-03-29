@@ -4,7 +4,7 @@ To make use of this project you will need an Arduino and a DW1000 (or a DWM1000 
 
 ## Ready to use boards
 
-Instead of the adapter board, have a look [here](https://github.com/thotro/arduino-dw1000/issues/129) or even [here](http://shop.localino.net). There are PCBs already availabe which carry arduino pro minis. If you send them an email, they also give a away only the PCBs (excl. the DWM and Arduino) for much cheaper.
+Instead of the adapter board, have a look [here](https://github.com/thotro/arduino-dw1000/issues/129) or even [here](http://www.localino.net). There are PCBs already availabe which carry arduino pro minis. If you send them an email, they also give a away only the PCBs (excl. the DWM and Arduino) for much cheaper.
 
 ## Level Shifting
 
