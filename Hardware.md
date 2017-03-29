@@ -2,7 +2,9 @@
 
 To make use of this project you will need an Arduino and a DW1000 (or a DWM1000 module). The project contains designs for a DWM1000 adapter board, however more complex projects will require additional components and designs. This page should be use to list hardware that has been successfully used with the DecaWave chip.
 
-Instead of the adapter board, have a look [> here <](https://github.com/thotro/arduino-dw1000/issues/129). There are PCBs already availabe which carry arduino pro minis. Maybe you can get some.
+## Ready to use boards
+
+Instead of the adapter board, have a look [here](https://github.com/thotro/arduino-dw1000/issues/129) or even [here](http://shop.localino.net). There are PCBs already availabe which carry arduino pro minis. If you send them an email, they also give a away only the PCBs (excl. the DWM and Arduino) for much cheaper.
 
 ## Level Shifting
 
