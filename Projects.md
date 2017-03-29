@@ -4,5 +4,5 @@ Please find an (unsorted) list of links to external project pages and internal l
 
 * [greymfm](https://github.com/greymfm) has put out some nice demo videos that feature indoor and outdoor motion sensing and device detection within custom defined areas. See [here](../issues/issue/62).
 
-* [kuek](https://github.com/kuek) shows some indoor videos where processing is done in realtime see [here] (https://www.youtube.com/watch?v=t1kuF8y7Lwg).
+* [kuek](https://github.com/kuek) shows some indoor videos where processing is done in realtime see the youtube video [here](https://www.youtube.com/watch?v=t1kuF8y7Lwg).
 
