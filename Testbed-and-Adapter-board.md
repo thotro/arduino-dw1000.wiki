@@ -44,8 +44,9 @@ Pin | Function
 
 
 ### Localino PCBs / diy-kit (the easier way)
-Instead of wiring everything by hand kuek developed PCBs, which can be used directly. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, incluing all components. These work and there are no struggles with the IRQ pin or wrong wiring. 
+Instead of wiring everything by hand kuek developed PCBs, which can be used immediately. He also developed a software which runs the 3D positioning algorithm. The results are shown on his website. There are also complete kits, incluing all components. These work and there are no struggles with the IRQ pin or wrong wiring. 
 If you ask them, they also sell PCBs pre-soldered with SMD components (without the DWM1000 chip or Arduino). So if you have already the Decawave chips and Arduino, just send them an email and ask for the PCBs only. You can also get the software and hardware under www.localino.net. 
+They have also STM32 based hardware which runs much faster than the arduino boards. With these is possible to get fast location of multiple tags and anchors. see the video here: https://www.youtube.com/watch?v=vubk64ok1TA
 Lets make this lib even better in the future!
 
 ### Wayne Board
@@ -55,4 +56,4 @@ part 2
 https://sites.google.com/site/wayneholder/uwb-ranging-with-the-decawave-dwm1000---part-ii
 
 Hint from @davepmo
-The problem is Wanyne's board drives the Reset pin with an LVC chip. I was able to make this board work without modifying the library but cutting the trace on the bottom of the board that runs from the lvc chip to the DW1000 reset pin. Then add a wire from the arduino pin9 directly to reset. The arduino will then drive reset low appropriately, and when it switches to an input, it "releases" the reset pin allowing it to pull itself high. Because the arduino never drives the pin high, it can be a 3V or 5V arduino, doesn't matter. Works and is stable.
+The problem is Wanyne's board drives the Reset pin with an LVC chip. I was able to make this board work without modifying the library but cutting the trace on the bottom of the board that runs from the lvc chip to the DW1000 reset pin. Then add a wire from the arduino pin9 directly to reset. The arduino will then drive reset low appropriately, and when it switches to an input, it "releases" the reset pin allowing it to pull itself high. Because the arduino never drives the pin high, it can be a 3V or 5V arduino, doesn't matter. 
