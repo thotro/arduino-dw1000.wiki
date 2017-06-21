@@ -48,6 +48,7 @@ Instead of wiring everything by hand kuek developed PCBs, which can be used imme
 If you ask them, they also sell PCBs pre-soldered with SMD components (without the DWM1000 chip or Arduino). So if you have already the Decawave chips and Arduino, just send them an email and ask for the PCBs only. You can also get the software and hardware under www.localino.net. 
 They have also STM32 based hardware which runs much faster than the arduino boards. With these is possible to get fast location of multiple tags and anchors. see the video here: https://www.youtube.com/watch?v=vubk64ok1TA
 Lets make this lib even better in the future!
+![](https://www.localino.net/shop/media/image/9b/1f/b6/localino_2-0Wr2.jpg)
 
 ### Wayne Board
 part 1
