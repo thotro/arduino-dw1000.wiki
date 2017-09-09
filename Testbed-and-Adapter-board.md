@@ -3,9 +3,9 @@
 The testbed in use employs
  * the DWM1000 on the adapter board
 
- * an Arduino (in this case a "Pro Mini")
+ * an Arduino (in this case a "Pro Mini 3.3V")
 
- * (a resistor and some wires)
+ * (a 330 Ohms resistor and some wires)
 
 and is wired just as follows:
 
