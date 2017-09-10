@@ -20,4 +20,5 @@ https://youtu.be/vubk64ok1TA
 ![localino](https://cloud.githubusercontent.com/assets/4239543/20702015/3dc1bf28-b616-11e6-98b3-edd8fcde85b5.png)(https://youtu.be/t1kuF8y7Lwg)
 
 # Location software
-There is python code available online on the Localino website, which allows to locate and track multiple tags. The python code retrieves UDP datagrams send from the Anchors to the application. It processes and draws them on a map nearly in realtime.
+There is python code available online on the Localino website, which allows to locate and track multiple tags. The python code retrieves UDP datagrams send from the Anchors to the application. It processes and draws them on a map nearly in realtime. 
+see here: http://www.localino.net/shop/detail/index/sArticle/14/sCategory/8
