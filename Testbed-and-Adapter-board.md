@@ -60,3 +60,7 @@ https://sites.google.com/site/wayneholder/uwb-ranging-with-the-decawave-dwm1000-
 
 Hint from @davepmo
 The problem is Wanyne's board drives the Reset pin with an LVC chip. I was able to make this board work without modifying the library but cutting the trace on the bottom of the board that runs from the lvc chip to the DW1000 reset pin. Then add a wire from the arduino pin9 directly to reset. The arduino will then drive reset low appropriately, and when it switches to an input, it "releases" the reset pin allowing it to pull itself high. Because the arduino never drives the pin high, it can be a 3V or 5V arduino, doesn't matter. 
+
+![Wayne Board Rev2 Modded - Bottom View](https://drive.google.com/uc?id=0B2zh1dsSWrDwanJzY05xTEg5SzQ)
+
+![Wayne Board Rev2 Modded - Top ](https://drive.google.com/uc?id=0B2zh1dsSWrDwdXhxZUc3UlVVVVk)
