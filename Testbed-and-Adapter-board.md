@@ -8,6 +8,10 @@ On their website there is an arduino PCB version available for good value. Much 
 They have also STM32 based hardware which runs much faster than the arduino boards. With these is possible to get fast location of multiple tags and anchors. see the video here: https://www.youtube.com/watch?v=vubk64ok1TA
 Lets make this lib even better in the future!
 
+Arduino 328p
+![](http://www.localino.net/shop/media/image/4a/88/f1/tag_v13_8M_sm.jpg)
+
+STM32F1
 ![](https://www.localino.net/shop/media/image/9b/1f/b6/localino_2-0Wr2.jpg)
 
 
