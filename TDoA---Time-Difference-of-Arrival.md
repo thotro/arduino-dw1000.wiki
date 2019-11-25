@@ -1,1 +1,0 @@
-Please fill with information of issues #47 #77 #108 #128 #130 #152
